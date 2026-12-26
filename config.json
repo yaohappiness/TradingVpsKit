@@ -1,0 +1,10 @@
+{
+    "Url": "https://hc-ping.com/REPLACE_ME",
+    "Method": "POST",
+    "IntervalSeconds": 60,
+    "TimeoutSeconds": 10,
+    "Retries": 1,
+    "RetryDelaySeconds": 3,
+    "Body": "",
+    "ContentType": "text/plain; charset=utf-8"
+}
